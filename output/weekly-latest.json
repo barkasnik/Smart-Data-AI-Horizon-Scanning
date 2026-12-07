@@ -1,34 +1,36 @@
 {
   "mode": "weekly",
-  "generated_at": "2026-11-30T20:15:54.262854+00:00",
+  "generated_at": "2026-12-07T20:59:17.999194+00:00",
   "synthesis": null,
   "articles": [
     {
       "article": {
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNklTUnpJSXZ6SHR6YzNHZ3hkanN6MC1HVU5DZHpzcFdSb3ZZVURoRlc2LWxJVkJZNEp0bFFXcDVpRnJiOXNzOFdZUWJFRkJaRE14SVVxMDh0MlpPanlLSjVQT2Z2LTNEZzViQ1VVVk1KU3gwMWViWUp6WVczLUZUdmZWbXpWbHFqRDBIVmwzSnBiNTlBUW9DcldGY2lEWEZIeGtKcU9oTy1ERjJJd2JmOXNySEZmaEhJeGNmR2RWSTBkTkYwYXdITkxJODRaQQ?oc=5",
-        "canonical_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNklTUnpJSXZ6SHR6YzNHZ3hkanN6MC1HVU5DZHpzcFdSb3ZZVURoRlc2LWxJVkJZNEp0bFFXcDVpRnJiOXNzOFdZUWJFRkJaRE14SVVxMDh0MlpPanlLSjVQT2Z2LTNEZzViQ1VVVk1KU3gwMWViWUp6WVczLUZUdmZWbXpWbHFqRDBIVmwzSnBiNTlBUW9DcldGY2lEWEZIeGtKcU9oTy1ERjJJd2JmOXNySEZmaEhJeGNmR2RWSTBkTkYwYXdITkxJODRaQQ?oc=5",
-        "title": "National Grid Architectures and Data Governance Bound Artificial Intelligence Electricity Forecasting Models",
-        "source_name": "Bioengineer.org",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWFpkbmVodTFKQmhRRGF1NUdGV3pPbm5Bb3Vfb3hOUHhaWDVXQmpBektEcEV1c050M3otSDFLWkZkSTR2RUJCQkNlNVd1ZWM2c2VuTlNrYlFJREozT2YzRVZheF9MNzgxRHlSTVExd2Y0N3BacmFqNk1NdlNSVTJ6cVRGYktRZ05jTWR4MVFKSVd6alRyTHVGV2xGaEt3ZXBkT3J6UUpDbXZEWjdl?oc=5",
+        "canonical_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWFpkbmVodTFKQmhRRGF1NUdGV3pPbm5Bb3Vfb3hOUHhaWDVXQmpBektEcEV1c050M3otSDFLWkZkSTR2RUJCQkNlNVd1ZWM2c2VuTlNrYlFJREozT2YzRVZheF9MNzgxRHlSTVExd2Y0N3BacmFqNk1NdlNSVTJ6cVRGYktRZ05jTWR4MVFKSVd6alRyTHVGV2xGaEt3ZXBkT3J6UUpDbXZEWjdl?oc=5",
+        "title": "BankThink As agentic AI meets open banking, a strong Section 1033 rule is needed",
+        "source_name": "American Banker",
         "author": "",
-        "published_at": "2026-11-30T06:10:06Z",
-        "discovered_at": "2026-11-30T20:12:52.679871Z",
-        "discovery_method": "google_news:smart data standards governance",
-        "heuristic_score": 49.77,
+        "published_at": "2026-12-03T12:30:00Z",
+        "discovered_at": "2026-12-07T20:46:14.230613Z",
+        "discovery_method": "google_news:agentic AI consent",
+        "heuristic_score": 86.38,
         "matched_terms": [
+          "adjacent smart/open data",
           "AI",
-          "governance",
+          "AI + Smart Data intersection",
+          "sectors",
           "recent"
         ]
       },
       "analysis": {
-        "relevance_score": 49,
+        "relevance_score": 86,
         "relevance_tier": "high",
         "primary_category": "AIxSmartData",
-        "bottom_line": "National Grid Architectures and Data Governance Bound Artificial Intelligence Electricity Forecasting Models is a relevant signal for AI-enabled services. The radar currently has headline/RSS evidence only, so it should be monitored rather than treated as a confirmed UK policy development.",
-        "summary": "Bioengineer.org reported the development described in the headline. The full source text was not available to the radar, so no further factual claims are inferred.",
-        "why_it_matters": "The subject intersects with AI-enabled services, which is relevant to the Smart Data programme. Its practical UK significance cannot be assessed reliably from the available metadata alone.",
+        "bottom_line": "BankThink As agentic AI meets open banking, a strong Section 1033 rule is needed is a relevant signal for AI-enabled services, open finance and payments, Smart Data. The radar currently has headline/RSS evidence only, so it should be monitored rather than treated as a confirmed UK policy development.",
+        "summary": "American Banker reported the development described in the headline. The full source text was not available to the radar, so no further factual claims are inferred.",
+        "why_it_matters": "The subject intersects with AI-enabled services, open finance and payments, Smart Data, which is relevant to the Smart Data programme. Its practical UK significance cannot be assessed reliably from the available metadata alone.",
         "government_smart_data_perspective": "Monitor and verify the original source. Do not infer a UK policy gap, regulatory weakness, adoption case or implementation requirement from this signal alone.",
-        "smart_data_ai_link": "Potential relevance to AI-enabled services; the available metadata is not enough to establish a concrete UK Smart Data or AI policy implication.",
+        "smart_data_ai_link": "Potential relevance to AI-enabled services, open finance and payments, Smart Data; the available metadata is not enough to establish a concrete UK Smart Data or AI policy implication.",
         "pestle": {
           "political": [],
           "economic": [],
@@ -48,59 +50,61 @@
           "impact": 3,
           "consequences": 3,
           "policy_advancement": 2,
-          "opportunity": 2,
+          "opportunity": 1,
           "monitoring_need": 5,
           "strategic_significance": 3,
           "implementation_risk": 2,
           "novelty": 2,
           "evidence_strength": 2,
-          "rationale": "The headline is relevant to AI-enabled services, but the radar does not have enough source text to support a UK policy conclusion. Treat this as a monitoring signal pending verification of the original article."
+          "rationale": "The headline is relevant to AI-enabled services, open finance and payments, Smart Data, but the radar does not have enough source text to support a UK policy conclusion. Treat this as a monitoring signal pending verification of the original article."
         },
         "policy_or_market_implications": [
           "Verify the original source before drawing any UK policy or market implication."
         ],
         "key_claims": [],
-        "source_perspective": "Monitoring signal from Bioengineer.org; the radar has not inferred the source's motives, position or UK applicability from metadata alone.",
+        "source_perspective": "Monitoring signal from American Banker; the radar has not inferred the source's motives, position or UK applicability from metadata alone.",
         "tensions_or_tradeoffs": [],
         "follow_up_questions": [
           "Does the full source contain evidence with a concrete implication for UK Smart Data policy or implementation?"
         ],
         "hashtags": [
-          "#Monitor"
+          "#Monitor",
+          "#AIxSmartData"
         ],
         "tags": [],
         "confidence": "low"
       },
-      "final_score": 40.83,
-      "priority_score": 54.71,
+      "final_score": 52.74,
+      "priority_score": 53.2,
       "mode": "weekly"
     },
     {
       "article": {
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMmFsODBLbEF1R0RZbEpsWVBRdUY4VFhnRDltZ3AxYkVxZm1uNndKWWpVV3ZRSnAtNzlIU282YWoyU09KQ3BSQW8wSjBzR3BzdGI5R1dLRU1DUWh3Q21LSEtvWW5lZVc3ajdtUUVnQzBnMkNiYWRNZ0pSTV9VbXRxMWFjc2l2V1NZMkFNYmFoVm5ZUHk2UHFjZWVUZUhUcVU?oc=5",
-        "canonical_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMmFsODBLbEF1R0RZbEpsWVBRdUY4VFhnRDltZ3AxYkVxZm1uNndKWWpVV3ZRSnAtNzlIU282YWoyU09KQ3BSQW8wSjBzR3BzdGI5R1dLRU1DUWh3Q21LSEtvWW5lZVc3ajdtUUVnQzBnMkNiYWRNZ0pSTV9VbXRxMWFjc2l2V1NZMkFNYmFoVm5ZUHk2UHFjZWVUZUhUcVU?oc=5",
-        "title": "Communications Biology Study Launches SMART Database for Stress Metabolite Analysis and Research",
-        "source_name": "CASRAI",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXBsWlAxNERkN1lvUkdXWHQ5cTdKTGkwaFZvWF9IejlzNExmVGdqTF9CNHZORVhudXE1bzVJQ0hMRmw3T2NBVmVWbm1WeEt3VEUzLVBpTWJrMXRuTkZ6QjNwaHNiZ2dPV2doSTBjWmxOYTNNNENBTUtRZzlDbHVDTkJlWFUwb2JNbnN3UlRjQWM0Q1Bzd2pvVHJaZW9GVE1IUkVvTlVsNmhRWHJZ?oc=5",
+        "canonical_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXBsWlAxNERkN1lvUkdXWHQ5cTdKTGkwaFZvWF9IejlzNExmVGdqTF9CNHZORVhudXE1bzVJQ0hMRmw3T2NBVmVWbm1WeEt3VEUzLVBpTWJrMXRuTkZ6QjNwaHNiZ2dPV2doSTBjWmxOYTNNNENBTUtRZzlDbHVDTkJlWFUwb2JNbnN3UlRjQWM0Q1Bzd2pvVHJaZW9GVE1IUkVvTlVsNmhRWHJZ?oc=5",
+        "title": "Why Human OAuth Consent Screens Fail When AI Agents Chain Tool Calls",
+        "source_name": "Cybersecurity Insiders",
         "author": "",
-        "published_at": "2026-11-29T21:43:18Z",
-        "discovered_at": "2026-11-30T20:12:52.679557Z",
-        "discovery_method": "google_news:smart data standards governance",
-        "heuristic_score": 51.63,
+        "published_at": "2026-12-05T16:21:34Z",
+        "discovered_at": "2026-12-07T20:46:14.231129Z",
+        "discovery_method": "google_news:AI delegation identity",
+        "heuristic_score": 61.16,
         "matched_terms": [
-          "smart data",
-          "sectors",
+          "AI",
+          "trust_identity",
+          "interoperability",
           "recent"
         ]
       },
       "analysis": {
-        "relevance_score": 51,
+        "relevance_score": 61,
         "relevance_tier": "high",
-        "primary_category": "non-negligible",
-        "bottom_line": "Communications Biology Study Launches SMART Database for Stress Metabolite Analysis and Research is a relevant signal for Smart Data. The radar currently has headline/RSS evidence only, so it should be monitored rather than treated as a confirmed UK policy development.",
-        "summary": "CASRAI reported the development described in the headline. The full source text was not available to the radar, so no further factual claims are inferred.",
-        "why_it_matters": "The subject intersects with Smart Data, which is relevant to the Smart Data programme. Its practical UK significance cannot be assessed reliably from the available metadata alone.",
+        "primary_category": "AI",
+        "bottom_line": "Why Human OAuth Consent Screens Fail When AI Agents Chain Tool Calls is a relevant signal for AI-enabled services, consent, identity or trust, interoperability and standards. The radar currently has headline/RSS evidence only, so it should be monitored rather than treated as a confirmed UK policy development.",
+        "summary": "Cybersecurity Insiders reported the development described in the headline. The full source text was not available to the radar, so no further factual claims are inferred.",
+        "why_it_matters": "The subject intersects with AI-enabled services, consent, identity or trust, interoperability and standards, which is relevant to the Smart Data programme. Its practical UK significance cannot be assessed reliably from the available metadata alone.",
         "government_smart_data_perspective": "Monitor and verify the original source. Do not infer a UK policy gap, regulatory weakness, adoption case or implementation requirement from this signal alone.",
-        "smart_data_ai_link": "Potential relevance to Smart Data; the available metadata is not enough to establish a concrete UK Smart Data or AI policy implication.",
+        "smart_data_ai_link": "Potential relevance to AI-enabled services, consent, identity or trust, interoperability and standards; the available metadata is not enough to establish a concrete UK Smart Data or AI policy implication.",
         "pestle": {
           "political": [],
           "economic": [],
@@ -117,34 +121,36 @@
         },
         "priority": {
           "urgency": 3,
-          "impact": 2,
-          "consequences": 1,
+          "impact": 3,
+          "consequences": 3,
           "policy_advancement": 2,
           "opportunity": 1,
-          "monitoring_need": 3,
-          "strategic_significance": 2,
-          "implementation_risk": 1,
+          "monitoring_need": 5,
+          "strategic_significance": 3,
+          "implementation_risk": 2,
           "novelty": 2,
           "evidence_strength": 2,
-          "rationale": "The headline is relevant to Smart Data, but the radar does not have enough source text to support a UK policy conclusion. Treat this as a monitoring signal pending verification of the original article."
+          "rationale": "The headline is relevant to AI-enabled services, consent, identity or trust, interoperability and standards, but the radar does not have enough source text to support a UK policy conclusion. Treat this as a monitoring signal pending verification of the original article."
         },
         "policy_or_market_implications": [
           "Verify the original source before drawing any UK policy or market implication."
         ],
         "key_claims": [],
-        "source_perspective": "Monitoring signal from CASRAI; the radar has not inferred the source's motives, position or UK applicability from metadata alone.",
+        "source_perspective": "Monitoring signal from Cybersecurity Insiders; the radar has not inferred the source's motives, position or UK applicability from metadata alone.",
         "tensions_or_tradeoffs": [],
         "follow_up_questions": [
           "Does the full source contain evidence with a concrete implication for UK Smart Data policy or implementation?"
         ],
         "hashtags": [
-          "#Monitor"
+          "#Monitor",
+          "#TrustFramework",
+          "#Interoperability"
         ],
         "tags": [],
         "confidence": "low"
       },
-      "final_score": 30.63,
-      "priority_score": 37.98,
+      "final_score": 43.95,
+      "priority_score": 53.2,
       "mode": "weekly"
     }
   ]
