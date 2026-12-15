@@ -1,19 +1,189 @@
 {
   "mode": "weekly",
-  "generated_at": "2026-12-07T20:59:17.999194+00:00",
+  "generated_at": "2026-12-15T03:40:47.151815+00:00",
   "synthesis": null,
   "articles": [
     {
       "article": {
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWFpkbmVodTFKQmhRRGF1NUdGV3pPbm5Bb3Vfb3hOUHhaWDVXQmpBektEcEV1c050M3otSDFLWkZkSTR2RUJCQkNlNVd1ZWM2c2VuTlNrYlFJREozT2YzRVZheF9MNzgxRHlSTVExd2Y0N3BacmFqNk1NdlNSVTJ6cVRGYktRZ05jTWR4MVFKSVd6alRyTHVGV2xGaEt3ZXBkT3J6UUpDbXZEWjdl?oc=5",
-        "canonical_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWFpkbmVodTFKQmhRRGF1NUdGV3pPbm5Bb3Vfb3hOUHhaWDVXQmpBektEcEV1c050M3otSDFLWkZkSTR2RUJCQkNlNVd1ZWM2c2VuTlNrYlFJREozT2YzRVZheF9MNzgxRHlSTVExd2Y0N3BacmFqNk1NdlNSVTJ6cVRGYktRZ05jTWR4MVFKSVd6alRyTHVGV2xGaEt3ZXBkT3J6UUpDbXZEWjdl?oc=5",
-        "title": "BankThink As agentic AI meets open banking, a strong Section 1033 rule is needed",
-        "source_name": "American Banker",
+        "url": "https://www.raidiam.com/insights/smart-property-data-2026-trust-framework-report",
+        "canonical_url": "https://www.raidiam.com/insights/smart-property-data-2026-trust-framework-report",
+        "title": "Smart Property Data 2026: Trust Framework Sandbox Findings",
+        "source_name": "Raidiam insights",
         "author": "",
-        "published_at": "2026-12-03T12:30:00Z",
-        "discovered_at": "2026-12-07T20:46:14.230613Z",
-        "discovery_method": "google_news:agentic AI consent",
-        "heuristic_score": 86.38,
+        "published_at": "2026-12-11T00:00:00Z",
+        "discovered_at": "2026-12-15T03:34:39.099783Z",
+        "discovery_method": "index:strategic_monitor",
+        "heuristic_score": 100.0,
+        "matched_terms": [
+          "smart data",
+          "AI",
+          "AI + Smart Data intersection",
+          "trust_identity",
+          "interoperability",
+          "governance",
+          "sectors",
+          "wider_government",
+          "source:raidiam.com",
+          "person:marie walker",
+          "recent"
+        ]
+      },
+      "analysis": {
+        "relevance_score": 100,
+        "relevance_tier": "high",
+        "primary_category": "Smart Data",
+        "bottom_line": "A new trust framework report for property data highlights existing technology and open standards, but calls for governance and investment to unlock smart data benefits.",
+        "summary": "The report from the Council for Licensed Conveyancers and Open Property Data Association identifies existing tech and standards for smart property data sharing, but recommends a voluntary scheme and permanent sandbox for coordination and interoperability.",
+        "why_it_matters": "The report underscores the potential for smart data in property transactions but also highlights the need for governance and investment to overcome sector-wide challenges.",
+        "government_smart_data_perspective": "The UK government should establish governance, accreditation, and funding for a voluntary Smart Property Data scheme, formalize a neutral body to enforce common rules, and make interoperability with future smart data schemes a design goal.",
+        "smart_data_ai_link": "The report emphasizes the intersection of smart data and AI in property transactions, recommending dynamic trust verification for non-human actors.",
+        "pestle": {
+          "political": [
+            "Establish governance, accreditation, and funding for a voluntary Smart Property Data scheme ahead of a statutory one."
+          ],
+          "economic": [
+            "Make interoperability with future Open Finance and Open Energy smart data schemes an explicit design goal."
+          ],
+          "social": [
+            "Treat digital verification as critical infrastructure for the UK's emerging smart data economy."
+          ],
+          "technological": [
+            "Set outcome-based standards for data, security, verification, and provenance rather than prescribing tools."
+          ],
+          "legal": [
+            "Make interoperability with future Open Finance and Open Energy smart data schemes an explicit design goal."
+          ],
+          "environmental": []
+        },
+        "swot": {
+          "strengths": [
+            "Existing technology and open standards support smart property data sharing today."
+          ],
+          "weaknesses": [
+            "Sector readiness to connect and lack of agreed common requirements and sector-wide standards hinder smart data benefits."
+          ],
+          "opportunities": [
+            "Future Open Finance and Open Energy smart data schemes provide a pathway for interoperability."
+          ],
+          "threats": [
+            "The absence of a neutral body to govern a sector-wide scheme poses governance challenges."
+          ]
+        },
+        "priority": {
+          "urgency": 5,
+          "impact": 5,
+          "consequences": 4,
+          "policy_advancement": 4,
+          "opportunity": 3,
+          "monitoring_need": 5,
+          "strategic_significance": 4,
+          "implementation_risk": 3,
+          "novelty": 4,
+          "evidence_strength": 5,
+          "rationale": "The report identifies existing tech and standards for smart property data sharing but recommends governance and investment to unlock benefits. It highlights the need for interoperability and dynamic trust verification, which are critical for the emerging smart data economy."
+        },
+        "policy_or_market_implications": [
+          "The UK government should establish a voluntary Smart Property Data scheme and a permanent sandbox for coordination and interoperability.",
+          "Data and technology providers should develop and adopt common standards and a common property data model."
+        ],
+        "key_claims": [
+          {
+            "claim": "Existing technology and open standards support smart property data sharing today.",
+            "claim_type": "reported_fact",
+            "evidence_note": ""
+          },
+          {
+            "claim": "The sector readiness to connect and lack of agreed common requirements and sector-wide standards hinder smart data benefits.",
+            "claim_type": "analysis",
+            "evidence_note": ""
+          },
+          {
+            "claim": "The absence of a neutral body to govern a sector-wide scheme poses governance challenges.",
+            "claim_type": "analysis",
+            "evidence_note": ""
+          },
+          {
+            "claim": "The report recommends a voluntary Smart Property Data scheme and a permanent sandbox for coordination and interoperability.",
+            "claim_type": "analysis",
+            "evidence_note": ""
+          },
+          {
+            "claim": "The report recommends setting outcome-based standards for data, security, verification, and provenance rather than prescribing tools.",
+            "claim_type": "analysis",
+            "evidence_note": ""
+          },
+          {
+            "claim": "The report recommends making interoperability with future Open Finance and Open Energy smart data schemes an explicit design goal.",
+            "claim_type": "analysis",
+            "evidence_note": ""
+          },
+          {
+            "claim": "The report recommends treating digital verification as critical infrastructure for the UK's emerging smart data economy.",
+            "claim_type": "analysis",
+            "evidence_note": ""
+          }
+        ],
+        "source_perspective": "Raidiam insights",
+        "tensions_or_tradeoffs": [
+          "Balancing the need for a neutral body to govern a sector-wide scheme with the need for interoperability and dynamic trust verification.",
+          "Determining the appropriate level of governance and funding for a voluntary Smart Property Data scheme."
+        ],
+        "follow_up_questions": [
+          "What are the implications of the report's recommendations for the UK government and industry stakeholders?",
+          "How can the UK government ensure that the permanent sandbox for the sector is effective and accessible to all stakeholders?",
+          "What are the potential challenges and opportunities for data and technology providers in adopting common standards and a common property data model?"
+        ],
+        "hashtags": [
+          "#AIxSmartData",
+          "#Monitor",
+          "#Urgent",
+          "#Strategic",
+          "#Threat",
+          "#PolicyGap"
+        ],
+        "tags": [
+          "#AIxSmartData",
+          "#PolicyGap",
+          "#Opportunity",
+          "#Threat",
+          "#Monitor",
+          "#Urgent",
+          "#Strategic",
+          "#ImplementationRisk",
+          "#RegulatoryChange",
+          "#ConsumerProtection",
+          "#Interoperability",
+          "#DigitalIdentity",
+          "#Consent",
+          "#Competition",
+          "#EconomicSecurity",
+          "#OpenFinance",
+          "#OpenProperty",
+          "#Energy",
+          "#Transport",
+          "#Trade",
+          "#Fraud",
+          "#International",
+          "#TrustFramework",
+          "#DataPortability"
+        ],
+        "confidence": "high"
+      },
+      "final_score": 91.16,
+      "priority_score": 86.4,
+      "mode": "weekly"
+    },
+    {
+      "article": {
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUTg3aks0QTdkUm43YVZlVERoaUlmdnJFNThFT3hnaUl3bUtiaXBMTUQ4dHdwbFdKcF9wNTgxQ3dYa0ZNcGQ0dlBOMWc2ck1nQU9NV25UV1J1LTFnXzFkSUJib0lFYmFPWkZjV3pVcHZvcG9pQXBETDROVGhjMndqWDhLWFFvRE5JX2tHNzJ6WmpWU2hKblNub1JSTmcxNlhPWS1EcHNMcGtaYUN3RHc?oc=5",
+        "canonical_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUTg3aks0QTdkUm43YVZlVERoaUlmdnJFNThFT3hnaUl3bUtiaXBMTUQ4dHdwbFdKcF9wNTgxQ3dYa0ZNcGQ0dlBOMWc2ck1nQU9NV25UV1J1LTFnXzFkSUJib0lFYmFPWkZjV3pVcHZvcG9pQXBETDROVGhjMndqWDhLWFFvRE5JX2tHNzJ6WmpWU2hKblNub1JSTmcxNlhPWS1EcHNMcGtaYUN3RHc?oc=5",
+        "title": "TrueLayer brings Open Banking to AI agents in UK for the first time",
+        "source_name": "Open Banking Expo",
+        "author": "",
+        "published_at": "2026-12-10T10:19:34Z",
+        "discovered_at": "2026-12-15T03:33:58.053293Z",
+        "discovery_method": "google_news:AI open finance",
+        "heuristic_score": 86.25,
         "matched_terms": [
           "adjacent smart/open data",
           "AI",
@@ -25,9 +195,9 @@
       "analysis": {
         "relevance_score": 86,
         "relevance_tier": "high",
-        "primary_category": "AIxSmartData",
-        "bottom_line": "BankThink As agentic AI meets open banking, a strong Section 1033 rule is needed is a relevant signal for AI-enabled services, open finance and payments, Smart Data. The radar currently has headline/RSS evidence only, so it should be monitored rather than treated as a confirmed UK policy development.",
-        "summary": "American Banker reported the development described in the headline. The full source text was not available to the radar, so no further factual claims are inferred.",
+        "primary_category": "Smart Data + AI",
+        "bottom_line": "TrueLayer brings Open Banking to AI agents in UK for the first time is a relevant signal for AI-enabled services, open finance and payments, Smart Data. The radar currently has headline/RSS evidence only, so it should be monitored rather than treated as a confirmed UK policy development.",
+        "summary": "Open Banking Expo reported the development described in the headline. The full source text was not available to the radar, so no further factual claims are inferred.",
         "why_it_matters": "The subject intersects with AI-enabled services, open finance and payments, Smart Data, which is relevant to the Smart Data programme. Its practical UK significance cannot be assessed reliably from the available metadata alone.",
         "government_smart_data_perspective": "Monitor and verify the original source. Do not infer a UK policy gap, regulatory weakness, adoption case or implementation requirement from this signal alone.",
         "smart_data_ai_link": "Potential relevance to AI-enabled services, open finance and payments, Smart Data; the available metadata is not enough to establish a concrete UK Smart Data or AI policy implication.",
@@ -50,11 +220,11 @@
           "impact": 3,
           "consequences": 3,
           "policy_advancement": 2,
-          "opportunity": 1,
+          "opportunity": 3,
           "monitoring_need": 5,
           "strategic_significance": 3,
           "implementation_risk": 2,
-          "novelty": 2,
+          "novelty": 4,
           "evidence_strength": 2,
           "rationale": "The headline is relevant to AI-enabled services, open finance and payments, Smart Data, but the radar does not have enough source text to support a UK policy conclusion. Treat this as a monitoring signal pending verification of the original article."
         },
@@ -62,7 +232,7 @@
           "Verify the original source before drawing any UK policy or market implication."
         ],
         "key_claims": [],
-        "source_perspective": "Monitoring signal from American Banker; the radar has not inferred the source's motives, position or UK applicability from metadata alone.",
+        "source_perspective": "Monitoring signal from Open Banking Expo; the radar has not inferred the source's motives, position or UK applicability from metadata alone.",
         "tensions_or_tradeoffs": [],
         "follow_up_questions": [
           "Does the full source contain evidence with a concrete implication for UK Smart Data policy or implementation?"
@@ -74,37 +244,36 @@
         "tags": [],
         "confidence": "low"
       },
-      "final_score": 52.74,
-      "priority_score": 53.2,
+      "final_score": 55.9,
+      "priority_score": 58.09,
       "mode": "weekly"
     },
     {
       "article": {
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXBsWlAxNERkN1lvUkdXWHQ5cTdKTGkwaFZvWF9IejlzNExmVGdqTF9CNHZORVhudXE1bzVJQ0hMRmw3T2NBVmVWbm1WeEt3VEUzLVBpTWJrMXRuTkZ6QjNwaHNiZ2dPV2doSTBjWmxOYTNNNENBTUtRZzlDbHVDTkJlWFUwb2JNbnN3UlRjQWM0Q1Bzd2pvVHJaZW9GVE1IUkVvTlVsNmhRWHJZ?oc=5",
-        "canonical_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXBsWlAxNERkN1lvUkdXWHQ5cTdKTGkwaFZvWF9IejlzNExmVGdqTF9CNHZORVhudXE1bzVJQ0hMRmw3T2NBVmVWbm1WeEt3VEUzLVBpTWJrMXRuTkZ6QjNwaHNiZ2dPV2doSTBjWmxOYTNNNENBTUtRZzlDbHVDTkJlWFUwb2JNbnN3UlRjQWM0Q1Bzd2pvVHJaZW9GVE1IUkVvTlVsNmhRWHJZ?oc=5",
-        "title": "Why Human OAuth Consent Screens Fail When AI Agents Chain Tool Calls",
-        "source_name": "Cybersecurity Insiders",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZW9QcThLOVNyVHVGNDNEOGgzdlJ5WWg2aVhTZzZoYmgyM3hRMkRVTEwtakN2Mno3SjJRZGZINnRpbmo5S3E1aDJnQXlVa2lvRXJJV2drci1RRWpYa3BZY0JlWklTdG5SMUw2YXc1RzRwcGVLQ0FpbGp1TXhSSDhEdjJ6dWhDZ1ZjUnB3YTcydHRuQ2lIeklDUjVqbXJtMjFZOGVUS2luakxjdFd6S2M0?oc=5",
+        "canonical_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZW9QcThLOVNyVHVGNDNEOGgzdlJ5WWg2aVhTZzZoYmgyM3hRMkRVTEwtakN2Mno3SjJRZGZINnRpbmo5S3E1aDJnQXlVa2lvRXJJV2drci1RRWpYa3BZY0JlWklTdG5SMUw2YXc1RzRwcGVLQ0FpbGp1TXhSSDhEdjJ6dWhDZ1ZjUnB3YTcydHRuQ2lIeklDUjVqbXJtMjFZOGVUS2luakxjdFd6S2M0?oc=5",
+        "title": "Identity vendors expand controls over AI agents and delegated authority",
+        "source_name": "Biometric Update",
         "author": "",
-        "published_at": "2026-12-05T16:21:34Z",
-        "discovered_at": "2026-12-07T20:46:14.231129Z",
+        "published_at": "2026-12-09T17:29:00Z",
+        "discovered_at": "2026-12-15T03:33:58.047381Z",
         "discovery_method": "google_news:AI delegation identity",
-        "heuristic_score": 61.16,
+        "heuristic_score": 50.02,
         "matched_terms": [
           "AI",
           "trust_identity",
-          "interoperability",
           "recent"
         ]
       },
       "analysis": {
-        "relevance_score": 61,
-        "relevance_tier": "high",
-        "primary_category": "AI",
-        "bottom_line": "Why Human OAuth Consent Screens Fail When AI Agents Chain Tool Calls is a relevant signal for AI-enabled services, consent, identity or trust, interoperability and standards. The radar currently has headline/RSS evidence only, so it should be monitored rather than treated as a confirmed UK policy development.",
-        "summary": "Cybersecurity Insiders reported the development described in the headline. The full source text was not available to the radar, so no further factual claims are inferred.",
-        "why_it_matters": "The subject intersects with AI-enabled services, consent, identity or trust, interoperability and standards, which is relevant to the Smart Data programme. Its practical UK significance cannot be assessed reliably from the available metadata alone.",
+        "relevance_score": 50,
+        "relevance_tier": "medium",
+        "primary_category": "Identity",
+        "bottom_line": "Identity vendors expand controls over AI agents and delegated authority is a relevant signal for AI-enabled services, consent, identity or trust. The radar currently has headline/RSS evidence only, so it should be monitored rather than treated as a confirmed UK policy development.",
+        "summary": "Biometric Update reported the development described in the headline. The full source text was not available to the radar, so no further factual claims are inferred.",
+        "why_it_matters": "The subject intersects with AI-enabled services, consent, identity or trust, which is relevant to the Smart Data programme. Its practical UK significance cannot be assessed reliably from the available metadata alone.",
         "government_smart_data_perspective": "Monitor and verify the original source. Do not infer a UK policy gap, regulatory weakness, adoption case or implementation requirement from this signal alone.",
-        "smart_data_ai_link": "Potential relevance to AI-enabled services, consent, identity or trust, interoperability and standards; the available metadata is not enough to establish a concrete UK Smart Data or AI policy implication.",
+        "smart_data_ai_link": "Potential relevance to AI-enabled services, consent, identity or trust; the available metadata is not enough to establish a concrete UK Smart Data or AI policy implication.",
         "pestle": {
           "political": [],
           "economic": [],
@@ -121,8 +290,8 @@
         },
         "priority": {
           "urgency": 3,
-          "impact": 3,
-          "consequences": 3,
+          "impact": 2,
+          "consequences": 1,
           "policy_advancement": 2,
           "opportunity": 1,
           "monitoring_need": 5,
@@ -130,27 +299,26 @@
           "implementation_risk": 2,
           "novelty": 2,
           "evidence_strength": 2,
-          "rationale": "The headline is relevant to AI-enabled services, consent, identity or trust, interoperability and standards, but the radar does not have enough source text to support a UK policy conclusion. Treat this as a monitoring signal pending verification of the original article."
+          "rationale": "The headline is relevant to AI-enabled services, consent, identity or trust, but the radar does not have enough source text to support a UK policy conclusion. Treat this as a monitoring signal pending verification of the original article."
         },
         "policy_or_market_implications": [
           "Verify the original source before drawing any UK policy or market implication."
         ],
         "key_claims": [],
-        "source_perspective": "Monitoring signal from Cybersecurity Insiders; the radar has not inferred the source's motives, position or UK applicability from metadata alone.",
+        "source_perspective": "Monitoring signal from Biometric Update; the radar has not inferred the source's motives, position or UK applicability from metadata alone.",
         "tensions_or_tradeoffs": [],
         "follow_up_questions": [
           "Does the full source contain evidence with a concrete implication for UK Smart Data policy or implementation?"
         ],
         "hashtags": [
           "#Monitor",
-          "#TrustFramework",
-          "#Interoperability"
+          "#TrustFramework"
         ],
         "tags": [],
         "confidence": "low"
       },
-      "final_score": 43.95,
-      "priority_score": 53.2,
+      "final_score": 34.71,
+      "priority_score": 44.93,
       "mode": "weekly"
     }
   ]
