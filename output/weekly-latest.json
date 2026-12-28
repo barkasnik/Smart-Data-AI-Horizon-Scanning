@@ -1,133 +1,19 @@
 {
   "mode": "weekly",
-  "generated_at": "2026-12-21T16:58:56.861229+00:00",
+  "generated_at": "2026-12-28T17:47:47.017675+00:00",
   "synthesis": null,
   "articles": [
     {
       "article": {
-        "url": "https://www.openbanking.org.uk/news/supporting-the-use-of-ai-agents-in-open-banking",
-        "canonical_url": "https://www.openbanking.org.uk/news/supporting-the-use-of-ai-agents-in-open-banking",
-        "title": "Supporting the use of AI agents in Open Banking",
-        "source_name": "Open Banking news",
-        "author": "Patrick Cannon",
-        "published_at": "2026-12-18T00:00:00Z",
-        "discovered_at": "2026-12-21T16:51:07.680155Z",
-        "discovery_method": "index:ecosystem",
-        "heuristic_score": 100.0,
-        "matched_terms": [
-          "adjacent smart/open data",
-          "AI",
-          "AI + Smart Data intersection",
-          "trust_identity",
-          "interoperability",
-          "sectors",
-          "source:openbanking.org.uk",
-          "recent"
-        ]
-      },
-      "analysis": {
-        "relevance_score": 100,
-        "relevance_tier": "high",
-        "primary_category": "AIxSmartData",
-        "bottom_line": "Open Banking is leveraging its existing infrastructure to support the development of AI-enabled services, with interim guidance to ensure safety and customer control.",
-        "summary": "Open Banking is developing interim guidance to support the use of AI agents in Open Banking, leveraging its secure infrastructure to facilitate innovation while maintaining customer control and safety.",
-        "why_it_matters": "The guidance helps firms explore AI-enabled services within Open Banking, ensuring safety and customer control, and aligns with the UK's commitment to supporting smart data and AI development.",
-        "government_smart_data_perspective": "The UK Smart Data programme should continue to monitor and support the development of AI-enabled services within Open Banking, ensuring alignment with existing regulatory requirements and infrastructure.",
-        "smart_data_ai_link": "The development of AI agents in Open Banking aligns with the Smart Data and AI intersection, providing a practical starting point for innovation while maintaining customer control and safety.",
-        "pestle": {
-          "political": [],
-          "economic": [],
-          "social": [],
-          "technological": [],
-          "legal": [],
-          "environmental": []
-        },
-        "swot": {
-          "strengths": [
-            "Existing Open Banking infrastructure supports the development of AI-enabled services"
-          ],
-          "weaknesses": [
-            "Requires ongoing monitoring and guidance to ensure safety and customer control"
-          ],
-          "opportunities": [
-            "Supports innovation in AI-enabled services within Open Banking"
-          ],
-          "threats": [
-            "Potential for new risks or unintended consequences with AI agents"
-          ]
-        },
-        "priority": {
-          "urgency": 3,
-          "impact": 4,
-          "consequences": 3,
-          "policy_advancement": 2,
-          "opportunity": 4,
-          "monitoring_need": 5,
-          "strategic_significance": 4,
-          "implementation_risk": 3,
-          "novelty": 2,
-          "evidence_strength": 5,
-          "rationale": "The development of AI agents in Open Banking is a significant development in the intersection of Smart Data and AI, requiring ongoing monitoring and guidance to ensure safety and customer control."
-        },
-        "policy_or_market_implications": [
-          "Open Banking's existing infrastructure can be leveraged to support the development of AI-enabled services",
-          "The interim guidance provides a practical starting point for firms considering the use of AI agents within Open Banking"
-        ],
-        "key_claims": [
-          {
-            "claim": "Open Banking is well placed to support the development of AI-enabled services within its existing infrastructure",
-            "claim_type": "analysis",
-            "evidence_note": "Existing Open Banking infrastructure provides a secure, regulated route for accessing financial data and initiating account-to-account payments, with established arrangements for authentication, consent and customer protection."
-          },
-          {
-            "claim": "The interim guidance sets out practical recommendations to support innovation while maintaining appropriate safeguards",
-            "claim_type": "analysis",
-            "evidence_note": "The guidance covers areas such as agent identification, transparency, security and customer control, with the aim of supporting innovation while maintaining appropriate safeguards."
-          }
-        ],
-        "source_perspective": "Open Banking Limited (OBL) is committed to working with the wider Open Banking ecosystem and regulators to understand and address the policy, regulatory and technical challenges associated with the use of AI agents in Open Banking.",
-        "tensions_or_tradeoffs": [
-          "Balancing innovation with customer control and safety",
-          "Ensuring the safety and security of AI agents within Open Banking"
-        ],
-        "follow_up_questions": [
-          "What are the specific challenges and opportunities associated with the use of AI agents in Open Banking?",
-          "How can the interim guidance be further refined to address emerging risks and challenges?"
-        ],
-        "hashtags": [
-          "#AIxSmartData",
-          "#Opportunity",
-          "#Monitor",
-          "#Strategic",
-          "#Threat"
-        ],
-        "tags": [
-          "#AIxSmartData",
-          "#OpenBanking",
-          "#Interoperability",
-          "#DigitalIdentity",
-          "#Consent",
-          "#TrustFramework",
-          "#OpenFinance",
-          "#OpenProperty"
-        ],
-        "confidence": "high"
-      },
-      "final_score": 78.94,
-      "priority_score": 67.6,
-      "mode": "weekly"
-    },
-    {
-      "article": {
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZEtlcGRENG5mU1d3Q2hPUmNlWlF4OFdwbEQ1S3BCRExycnZFTllHMkdIcEVBb2V4TV9wWnRqNHFZZlpCY2dtR3hzYnE4YlBiSXpxZkxOOWFaQUxKeEo0NFBib3NEV1pxRHRLckpSWllzMFh3NDA1UHVMNXEwOWFLOVBGaW90dHRLTG8tZ3RPbGEyTk1FS211elRSZThpZnJRMW5UUlFXY1lFX1pLS2Rr?oc=5",
-        "canonical_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZEtlcGRENG5mU1d3Q2hPUmNlWlF4OFdwbEQ1S3BCRExycnZFTllHMkdIcEVBb2V4TV9wWnRqNHFZZlpCY2dtR3hzYnE4YlBiSXpxZkxOOWFaQUxKeEo0NFBib3NEV1pxRHRLckpSWllzMFh3NDA1UHVMNXEwOWFLOVBGaW90dHRLTG8tZ3RPbGEyTk1FS211elRSZThpZnJRMW5UUlFXY1lFX1pLS2Rr?oc=5",
-        "title": "AI agents expose gaps in digital public infrastructure trust frameworks",
-        "source_name": "Biometric Update",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWW00Qzlqb1pybWlNSzlLYW9jaTFrYmF4UE81WWpCUkV1UXY5bmVZWUJsbjQ4eWVtX3JmX2dRLU92cHVjWU9KNm1FUVBqN1didTlWVV9FbnRTVnFjdHNkRl92UGJLZjkzbUN4Y0ZTWUVUUVFoajZPV0lsM0VSb1dnblgwR1ZaTEppVTNheVRnT002UG5oQWtOa2xyLW41a3dHTlE2SGJFMTdDZ0xEb19Sc2F4UWl0NHk4NEwzOW1jemlBeW1PNlotNXY3LUJZQjN0TEg3bWVmdmRvOFZwWHlZQTBfbjNhbXI1akE?oc=5",
+        "canonical_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWW00Qzlqb1pybWlNSzlLYW9jaTFrYmF4UE81WWpCUkV1UXY5bmVZWUJsbjQ4eWVtX3JmX2dRLU92cHVjWU9KNm1FUVBqN1didTlWVV9FbnRTVnFjdHNkRl92UGJLZjkzbUN4Y0ZTWUVUUVFoajZPV0lsM0VSb1dnblgwR1ZaTEppVTNheVRnT002UG5oQWtOa2xyLW41a3dHTlE2SGJFMTdDZ0xEb19Sc2F4UWl0NHk4NEwzOW1jemlBeW1PNlotNXY3LUJZQjN0TEg3bWVmdmRvOFZwWHlZQTBfbjNhbXI1akE?oc=5",
+        "title": "Govt’s agentic AI push raises legal questions over cross-ministry data access, consent and liability",
+        "source_name": "Exchange4Media",
         "author": "",
-        "published_at": "2026-12-21T16:45:00Z",
-        "discovered_at": "2026-12-21T16:51:00.475479Z",
-        "discovery_method": "google_news:AI delegation identity",
-        "heuristic_score": 52.0,
+        "published_at": "2026-12-22T04:03:46Z",
+        "discovered_at": "2026-12-28T17:43:22.034510Z",
+        "discovery_method": "google_news:agentic AI consent",
+        "heuristic_score": 49.64,
         "matched_terms": [
           "AI",
           "trust_identity",
@@ -135,11 +21,11 @@
         ]
       },
       "analysis": {
-        "relevance_score": 52,
+        "relevance_score": 49,
         "relevance_tier": "high",
         "primary_category": "AIxSmartData",
-        "bottom_line": "AI agents expose gaps in digital public infrastructure trust frameworks is a relevant signal for AI-enabled services, consent, identity or trust. The radar currently has headline/RSS evidence only, so it should be monitored rather than treated as a confirmed UK policy development.",
-        "summary": "Biometric Update reported the development described in the headline. The full source text was not available to the radar, so no further factual claims are inferred.",
+        "bottom_line": "Govt’s agentic AI push raises legal questions over cross-ministry data access, consent and liability is a relevant signal for AI-enabled services, consent, identity or trust. The radar currently has headline/RSS evidence only, so it should be monitored rather than treated as a confirmed UK policy development.",
+        "summary": "Exchange4Media reported the development described in the headline. The full source text was not available to the radar, so no further factual claims are inferred.",
         "why_it_matters": "The subject intersects with AI-enabled services, consent, identity or trust, which is relevant to the Smart Data programme. Its practical UK significance cannot be assessed reliably from the available metadata alone.",
         "government_smart_data_perspective": "Monitor and verify the original source. Do not infer a UK policy gap, regulatory weakness, adoption case or implementation requirement from this signal alone.",
         "smart_data_ai_link": "Potential relevance to AI-enabled services, consent, identity or trust; the available metadata is not enough to establish a concrete UK Smart Data or AI policy implication.",
@@ -160,9 +46,9 @@
         "priority": {
           "urgency": 3,
           "impact": 3,
-          "consequences": 2,
+          "consequences": 3,
           "policy_advancement": 2,
-          "opportunity": 1,
+          "opportunity": 2,
           "monitoring_need": 5,
           "strategic_significance": 3,
           "implementation_risk": 2,
@@ -174,7 +60,7 @@
           "Verify the original source before drawing any UK policy or market implication."
         ],
         "key_claims": [],
-        "source_perspective": "Monitoring signal from Biometric Update; the radar has not inferred the source's motives, position or UK applicability from metadata alone.",
+        "source_perspective": "Monitoring signal from Exchange4Media; the radar has not inferred the source's motives, position or UK applicability from metadata alone.",
         "tensions_or_tradeoffs": [],
         "follow_up_questions": [
           "Does the full source contain evidence with a concrete implication for UK Smart Data policy or implementation?"
@@ -186,21 +72,21 @@
         "tags": [],
         "confidence": "low"
       },
-      "final_score": 39.07,
-      "priority_score": 50.57,
+      "final_score": 40.81,
+      "priority_score": 54.71,
       "mode": "weekly"
     },
     {
       "article": {
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNUFTTmdtQkNWTjhoMktYMU53WEtnZ3AzbFpqSGR6LUxjOVk0d2VkM0FyT3E5YTlNUGpoVU42bEZyS3E5aWpzZmVzQVpkSFdERlJxZVQ5ZmJZbUdUWHN1eG9xTnNlZm1CeXRDYUdObk1yQWZWM0ZKZkhiN3B0MnRoYjBoQnVnUm9aNWowaXJJMExsVENLbmhES0VxeGpLZDhLOS1zRjhTcXQ?oc=5",
-        "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNUFTTmdtQkNWTjhoMktYMU53WEtnZ3AzbFpqSGR6LUxjOVk0d2VkM0FyT3E5YTlNUGpoVU42bEZyS3E5aWpzZmVzQVpkSFdERlJxZVQ5ZmJZbUdUWHN1eG9xTnNlZm1CeXRDYUdObk1yQWZWM0ZKZkhiN3B0MnRoYjBoQnVnUm9aNWowaXJJMExsVENLbmhES0VxeGpLZDhLOS1zRjhTcXQ?oc=5",
-        "title": "When AI Agents Coordinate, Governance Must Follow the Team",
-        "source_name": "Global Policy Journal",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOFJzTGRyQmJ0ZHUxQ2ZtTkgxYkl5WGhGT19HLTZ3Mk56a2k4bm82M0E5WXRTVW9CZjRBeEhtQ19LQlJCeDZobk9YYUlzMFl3c01kMVRlM0hYX0RqQ2FWamVtdmtCXzE3NEpiQ3JXM0w2YUExS0VxMW80dUxWZUJYYjRZemJ0VG1iM0dVcUhLZUpHcFJpcHNfbEM2V2tIZzVBZ2xKcVB0eHdnZk9DRVdWSklJNTAwUng1TkhqeWlvU3NvMHFBQzRMblpaRGRkZ0k?oc=5",
+        "canonical_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOFJzTGRyQmJ0ZHUxQ2ZtTkgxYkl5WGhGT19HLTZ3Mk56a2k4bm82M0E5WXRTVW9CZjRBeEhtQ19LQlJCeDZobk9YYUlzMFl3c01kMVRlM0hYX0RqQ2FWamVtdmtCXzE3NEpiQ3JXM0w2YUExS0VxMW80dUxWZUJYYjRZemJ0VG1iM0dVcUhLZUpHcFJpcHNfbEM2V2tIZzVBZ2xKcVB0eHdnZk9DRVdWSklJNTAwUng1TkhqeWlvU3NvMHFBQzRMblpaRGRkZ0k?oc=5",
+        "title": "ChainIT Asks Federal Regulators to Require Accountability for AI Agent Authority",
+        "source_name": "TradingView",
         "author": "",
-        "published_at": "2026-12-18T00:00:00Z",
-        "discovered_at": "2026-12-21T16:51:00.481477Z",
-        "discovery_method": "google_news:AI authorized third party",
-        "heuristic_score": 48.61,
+        "published_at": "2026-12-27T22:59:41Z",
+        "discovered_at": "2026-12-28T17:43:22.035369Z",
+        "discovery_method": "google_news:AI delegation identity",
+        "heuristic_score": 49.69,
         "matched_terms": [
           "AI",
           "governance",
@@ -208,11 +94,11 @@
         ]
       },
       "analysis": {
-        "relevance_score": 48,
+        "relevance_score": 49,
         "relevance_tier": "high",
         "primary_category": "AIxSmartData",
-        "bottom_line": "When AI Agents Coordinate, Governance Must Follow the Team is a relevant signal for AI-enabled services. The radar currently has headline/RSS evidence only, so it should be monitored rather than treated as a confirmed UK policy development.",
-        "summary": "Global Policy Journal reported the development described in the headline. The full source text was not available to the radar, so no further factual claims are inferred.",
+        "bottom_line": "ChainIT Asks Federal Regulators to Require Accountability for AI Agent Authority is a relevant signal for AI-enabled services. The radar currently has headline/RSS evidence only, so it should be monitored rather than treated as a confirmed UK policy development.",
+        "summary": "TradingView reported the development described in the headline. The full source text was not available to the radar, so no further factual claims are inferred.",
         "why_it_matters": "The subject intersects with AI-enabled services, which is relevant to the Smart Data programme. Its practical UK significance cannot be assessed reliably from the available metadata alone.",
         "government_smart_data_perspective": "Monitor and verify the original source. Do not infer a UK policy gap, regulatory weakness, adoption case or implementation requirement from this signal alone.",
         "smart_data_ai_link": "Potential relevance to AI-enabled services; the available metadata is not enough to establish a concrete UK Smart Data or AI policy implication.",
@@ -247,7 +133,7 @@
           "Verify the original source before drawing any UK policy or market implication."
         ],
         "key_claims": [],
-        "source_perspective": "Monitoring signal from Global Policy Journal; the radar has not inferred the source's motives, position or UK applicability from metadata alone.",
+        "source_perspective": "Monitoring signal from TradingView; the radar has not inferred the source's motives, position or UK applicability from metadata alone.",
         "tensions_or_tradeoffs": [],
         "follow_up_questions": [
           "Does the full source contain evidence with a concrete implication for UK Smart Data policy or implementation?"
@@ -258,7 +144,7 @@
         "tags": [],
         "confidence": "low"
       },
-      "final_score": 29.58,
+      "final_score": 29.94,
       "priority_score": 37.98,
       "mode": "weekly"
     }
