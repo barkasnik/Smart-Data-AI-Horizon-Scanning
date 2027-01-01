@@ -1,141 +1,155 @@
 {
   "mode": "monthly",
-  "generated_at": "2026-12-02T05:05:27.008962+00:00",
+  "generated_at": "2027-01-01T16:16:56.084231+00:00",
   "synthesis": {
     "mode": "monthly",
-    "headline": "UK Smart Data Monthly Synthesis",
-    "executive_summary": "This month, the UK Smart Data programme faces a critical challenge with AI agent permissions misuse, requiring a more granular authorization approach. The programme also needs to address governance and risk management for agentic AI in banking. Here’s a concise synthesis of the key issues and their implications:",
+    "headline": "UK Smart Data Policy Synthesis for the Month",
+    "executive_summary": "This month, the UK Smart Data policy landscape has seen significant developments in both the property sector and the banking industry, with emerging AI challenges in the Middle East also warranting attention. Here’s a concise synthesis of the key priorities and challenges:",
     "ranked_priorities": [],
     "emerging_patterns": [],
     "ai_smart_data_developments": [],
     "wider_smart_data_developments": [],
     "policy_gaps": [
-      "Develop clear governance and risk management frameworks for agentic AI to support its adoption in banking and other sectors."
+      "Establishing a governance framework and standardization for smart property data sharing, as identified in the Council for Licensed Conveyancers and Open Property Data Association's report on the feasibility of smart data sharing in the property sector. This aligns with the need to address governance and standardization challenges highlighted in the report.",
+      "Considering how existing Open Banking infrastructure can be leveraged to support the development of AI-enabled services, ensuring appropriate safeguards and customer protection. This aligns with the need to integrate AI into banking services while maintaining safety and customer protection.",
+      "Exploring AI and security partnerships to address emerging threats and promote stability in the Middle East, as highlighted in the World Insights report on the Middle East's 2027 outlook. This aligns with the need to leverage AI and security partnerships to address regional challenges."
     ],
     "opportunities": [
-      "Implement more granular authorization controls to address the misuse of AI agents' permissions within existing capabilities."
+      "Developing a voluntary Smart Property Data scheme and a permanent sandbox for the sector, as recommended by the Council for Licensed Conveyancers and Open Property Data Association. This aligns with the need to establish governance and standardization for smart property data sharing.",
+      "Integrating AI into banking services while ensuring appropriate safeguards and customer protection, as recommended by the Open Banking news report. This aligns with the need to leverage existing infrastructure to support AI development in banking.",
+      "Enhancing AI and security partnerships to address emerging threats and promote stability in the Middle East, as recommended by the World Insights report. This aligns with the need to leverage AI and security partnerships to address regional challenges."
     ],
     "threats": [
-      "Unaddressed misuse of AI agents' permissions could undermine the UK Smart Data programme's objectives."
+      "Potential risks associated with AI development in the banking sector, as highlighted in the Open Banking news report. This aligns with the need to ensure appropriate safeguards and customer protection when integrating AI into banking services.",
+      "Emerging threats and challenges in the Middle East, as highlighted in the World Insights report. This aligns with the need to address regional challenges through AI and security partnerships.",
+      "Potential governance and standardization issues in the property sector, as highlighted in the Council for Licensed Conveyancers and Open Property Data Association's report. This aligns with the need to establish governance and standardization for smart property data sharing."
     ],
     "tensions_to_watch": [],
     "monitoring_list": [
-      "Continue monitoring the implementation of more granular authorization controls for AI agents' permissions."
+      "Continued monitoring of the Open Banking infrastructure to ensure appropriate safeguards and customer protection as AI-enabled services develop.",
+      "Ongoing engagement with the Middle East to promote stability and address emerging threats through AI and security partnerships.",
+      "Regular review of the Smart Property Data scheme and sandbox to ensure governance and standardization are in place."
     ],
     "questions_for_policy_teams": [
-      "Can we develop a comprehensive framework for governance and risk management for agentic AI in banking?"
+      "How can we best support the establishment of a voluntary Smart Property Data scheme and a permanent sandbox for the sector?",
+      "How can we ensure appropriate safeguards and customer protection when integrating AI into banking services?",
+      "How can we leverage AI and security partnerships to address emerging threats and promote stability in the Middle East?"
     ],
     "confidence": "high"
   },
   "articles": [
     {
       "article": {
-        "url": "https://www.raidiam.com/insights/stop-ai-agents-reaching-data-they-should-not",
-        "canonical_url": "https://www.raidiam.com/insights/stop-ai-agents-reaching-data-they-should-not",
-        "title": "How to Stop AI Agents Reaching Data They Should Not",
+        "url": "https://www.raidiam.com/insights/smart-property-data-2026-trust-framework-report",
+        "canonical_url": "https://www.raidiam.com/insights/smart-property-data-2026-trust-framework-report",
+        "title": "Smart Property Data 2026: Trust Framework Sandbox Findings",
         "source_name": "Raidiam insights",
         "author": "",
-        "published_at": "2026-11-20T00:00:00Z",
-        "discovered_at": "2026-12-02T04:54:32.343957Z",
+        "published_at": "2026-12-11T00:00:00Z",
+        "discovered_at": "2027-01-01T16:02:46.059594Z",
         "discovery_method": "index:strategic_monitor",
         "heuristic_score": 100.0,
         "matched_terms": [
-          "adjacent smart/open data",
+          "smart data",
           "AI",
           "AI + Smart Data intersection",
           "trust_identity",
           "interoperability",
           "governance",
           "sectors",
+          "wider_government",
           "source:raidiam.com",
+          "person:marie walker",
           "recent"
         ]
       },
       "analysis": {
         "relevance_score": 100,
         "relevance_tier": "high",
-        "primary_category": "AI + Smart Data intersection",
-        "bottom_line": "The misuse of AI agents' permissions requires a more granular approach to authorization, especially in shared service accounts and long-lived credentials.",
-        "summary": "Misuse of AI agents' permissions is a significant issue, particularly in shared service accounts and long-lived credentials. The UK Smart Data programme should consider implementing more granular authorization controls to mitigate these risks.",
-        "why_it_matters": "The misuse of AI agents' permissions can lead to unauthorized access to sensitive data, which is a critical concern for the UK Smart Data programme. Granular authorization controls are necessary to prevent such misuse.",
-        "government_smart_data_perspective": "Strength: The UK Smart Data programme already has a strong foundation in existing capabilities. Weakness: There is a need for more granular authorization controls to address the misuse of AI agents' permissions. Opportunity: The UK Smart Data programme can leverage existing capabilities to implement more granular authorization controls. Threat: The misuse of AI agents' permissions could undermine the UK Smart Data programme's objectives.",
-        "smart_data_ai_link": "The misuse of AI agents' permissions is a critical issue in the intersection of Smart Data and AI. The UK Smart Data programme should consider implementing more granular authorization controls to address this issue.",
+        "primary_category": "Smart Data",
+        "bottom_line": "A new report from the Council for Licensed Conveyancers and Open Property Data Association highlights the feasibility of smart data sharing in the property sector, but identifies governance and standardization as key challenges.",
+        "summary": "The report from the Council for Licensed Conveyancers and Open Property Data Association suggests that smart data sharing for property transactions is now possible with existing technology, but calls for governance and standardization to unlock its full potential.",
+        "why_it_matters": "This report underscores the intersection of smart data and AI in the property sector, highlighting the need for coordination and standardization to facilitate seamless data sharing and interoperability.",
+        "government_smart_data_perspective": "The UK Smart Data programme should prioritize the establishment of governance, accreditation, and funding for a voluntary Smart Property Data scheme, as well as the creation of a permanent sandbox for the sector.",
+        "smart_data_ai_link": "The report emphasizes the importance of smart data and AI in the property sector, recommending the development of common standards and a machine-readable trust registry to ensure data security and interoperability.",
         "pestle": {
-          "political": [],
-          "economic": [],
-          "social": [],
-          "technological": [
-            "APIs",
-            "trust_identity",
-            "interoperability",
-            "AI",
-            "governance"
+          "political": [
+            "The UK Smart Data programme should prioritize the establishment of governance, accreditation, and funding for a voluntary Smart Property Data scheme, and formalize the work into a body with the authority to enforce common rules and coordinate implementation."
           ],
-          "legal": [],
+          "economic": [
+            "The report recommends making interoperability with future Open Finance and Open Energy smart data schemes an explicit design goal from the outset, rather than a retrofit."
+          ],
+          "social": [
+            "The report calls for digital verification to be treated as critical infrastructure for the UK's emerging smart data economy."
+          ],
+          "technological": [
+            "The report recommends setting outcome-based standards for data, security, verification, and provenance rather than prescribing tools, favoring mutual recognition across schemes and a machine-readable trust registry."
+          ],
+          "legal": [
+            "The report identifies 15 pieces of legislation with implications for home buying and selling data, now under review by government lawyers."
+          ],
           "environmental": []
         },
         "swot": {
           "strengths": [
-            "Existing UK capability in Smart Data and AI."
+            "Existing technology and open standards support smart data sharing in the property sector."
           ],
           "weaknesses": [
-            "Need for more granular authorization controls to address misuse of AI agents' permissions."
+            "Sector readiness to connect and the absence of agreed common requirements and sector-wide standards are constraints."
           ],
           "opportunities": [
-            "Leverage existing capabilities to implement more granular authorization controls."
+            "The creation of a permanent sandbox for the sector could facilitate learning and testing of smart data schemes."
           ],
           "threats": [
-            "Misuse of AI agents' permissions could undermine the UK Smart Data programme's objectives."
+            "The lack of a neutral body to govern a sector-wide scheme poses a risk to the sector's smart data ambition."
           ]
         },
         "priority": {
           "urgency": 5,
           "impact": 5,
-          "consequences": 5,
-          "policy_advancement": 5,
-          "opportunity": 5,
+          "consequences": 4,
+          "policy_advancement": 4,
+          "opportunity": 3,
           "monitoring_need": 5,
           "strategic_significance": 5,
-          "implementation_risk": 5,
-          "novelty": 5,
+          "implementation_risk": 4,
+          "novelty": 3,
           "evidence_strength": 5,
-          "rationale": "The misuse of AI agents' permissions is a significant issue that requires immediate attention from the UK Smart Data programme. Granular authorization controls are necessary to prevent misuse and ensure data security."
+          "rationale": "The report provides insights into the feasibility and challenges of smart data sharing in the property sector, highlighting the need for governance and standardization. This aligns with the UK Smart Data programme's focus on interoperability, digital identity, and AI governance."
         },
         "policy_or_market_implications": [
-          "The UK Smart Data programme should consider implementing more granular authorization controls to address the misuse of AI agents' permissions.",
-          "Existing capabilities in Smart Data and AI can be leveraged to implement more granular authorization controls.",
-          "Misuse of AI agents' permissions could undermine the UK Smart Data programme's objectives."
+          "The UK Smart Data programme should prioritize the establishment of a voluntary Smart Property Data scheme and a permanent sandbox for the sector.",
+          "The creation of a permanent sandbox for the sector could facilitate learning and testing of smart data schemes."
         ],
         "key_claims": [
           {
-            "claim": "The misuse of AI agents' permissions is a significant issue in the intersection of Smart Data and AI.",
+            "claim": "Smart data sharing for property transactions is now possible with existing technology, but governance and standardization are needed to unlock its full potential.",
             "claim_type": "analysis",
-            "evidence_note": "The misuse of AI agents' permissions can lead to unauthorized access to sensitive data, which is a critical concern for the UK Smart Data programme. Granular authorization controls are necessary to prevent such misuse."
+            "evidence_note": "The report from the Council for Licensed Conveyancers and Open Property Data Association."
           },
           {
-            "claim": "The misuse of AI agents' permissions requires a more granular approach to authorization, especially in shared service accounts and long-lived credentials.",
+            "claim": "The creation of a permanent sandbox for the sector could facilitate learning and testing of smart data schemes.",
             "claim_type": "analysis",
-            "evidence_note": "The misuse of AI agents' permissions is a significant issue, particularly in shared service accounts and long-lived credentials. The UK Smart Data programme should consider implementing more granular authorization controls to mitigate these risks."
+            "evidence_note": "The report from the Council for Licensed Conveyancers and Open Property Data Association."
           },
           {
-            "claim": "The misuse of AI agents' permissions could undermine the UK Smart Data programme's objectives.",
+            "claim": "The UK Smart Data programme should prioritize the establishment of a voluntary Smart Property Data scheme and a permanent sandbox for the sector.",
             "claim_type": "analysis",
-            "evidence_note": "The misuse of AI agents' permissions could undermine the UK Smart Data programme's objectives. Granular authorization controls are necessary to prevent such misuse."
+            "evidence_note": "The report from the Council for Licensed Conveyancers and Open Property Data Association."
           }
         ],
-        "source_perspective": "Raidiam insights",
+        "source_perspective": "The report from the Council for Licensed Conveyancers and Open Property Data Association provides insights into the feasibility and challenges of smart data sharing in the property sector, highlighting the need for governance and standardization. This aligns with the UK Smart Data programme's focus on interoperability, digital identity, and AI governance.",
         "tensions_or_tradeoffs": [
-          "Balancing the need for granular authorization controls with the need to maintain efficiency and ease of use for AI agents.",
-          "The effectiveness of granular authorization controls in preventing misuse of AI agents' permissions may depend on the specific context and implementation."
+          "The need for governance and standardization in the property sector creates tension with the existing technology and open standards that support smart data sharing.",
+          "The creation of a permanent sandbox for the sector could facilitate learning and testing of smart data schemes, but may also create a risk of fragmentation if not managed properly."
         ],
         "follow_up_questions": [
-          "What are the specific controls that can be implemented to address the misuse of AI agents' permissions?",
-          "How can the UK Smart Data programme ensure that granular authorization controls are effectively implemented and enforced?",
-          "What are the potential challenges and risks associated with implementing granular authorization controls for AI agents?"
+          "What steps will the UK Smart Data programme take to establish governance and funding for a voluntary Smart Property Data scheme?",
+          "How will the UK Smart Data programme ensure the interoperability of the Smart Property Data scheme with future Open Finance and Open Energy smart data schemes?",
+          "What measures will be taken to ensure the security and verification of data in the Smart Property Data scheme?"
         ],
         "hashtags": [
           "#AIxSmartData",
-          "#Opportunity",
           "#Monitor",
           "#Urgent",
           "#Strategic",
@@ -170,20 +184,20 @@
         ],
         "confidence": "high"
       },
-      "final_score": 100.0,
-      "priority_score": 100.0,
+      "final_score": 90.9,
+      "priority_score": 86.0,
       "mode": "monthly"
     },
     {
       "article": {
-        "url": "https://www.raidiam.com/insights/agentic-ai-in-banking-pilots-to-production",
-        "canonical_url": "https://www.raidiam.com/insights/agentic-ai-in-banking-pilots-to-production",
-        "title": "Agentic AI in Banking: Twenty Pilots, Nothing in Production",
-        "source_name": "Raidiam insights",
-        "author": "David Oppenheim",
-        "published_at": "2026-11-06T00:00:00Z",
-        "discovered_at": "2026-12-02T04:54:33.768056Z",
-        "discovery_method": "index:strategic_monitor",
+        "url": "https://www.openbanking.org.uk/news/supporting-the-use-of-ai-agents-in-open-banking",
+        "canonical_url": "https://www.openbanking.org.uk/news/supporting-the-use-of-ai-agents-in-open-banking",
+        "title": "Supporting the use of AI agents in Open Banking",
+        "source_name": "Open Banking news",
+        "author": "Patrick Cannon",
+        "published_at": "2026-12-18T00:00:00Z",
+        "discovered_at": "2027-01-01T16:02:21.816833Z",
+        "discovery_method": "index:ecosystem",
         "heuristic_score": 100.0,
         "matched_terms": [
           "adjacent smart/open data",
@@ -191,43 +205,170 @@
           "AI + Smart Data intersection",
           "trust_identity",
           "interoperability",
-          "governance",
           "sectors",
-          "wider_government",
-          "source:raidiam.com",
+          "source:openbanking.org.uk",
           "recent"
         ]
       },
       "analysis": {
         "relevance_score": 100,
         "relevance_tier": "high",
-        "primary_category": "AIxSmartData",
-        "bottom_line": "UK banks are struggling to move agentic AI pilots into production due to governance and risk management challenges.",
-        "summary": "UK banks have twenty agentic AI pilot projects, but few have reached production. The main issue is governance and risk management, with banks needing to clearly define who the agents are, who authorizes them, and what they are allowed to do.",
-        "why_it_matters": "The lack of clear governance and risk management frameworks is holding back the adoption of agentic AI in banking, which could impact the wider Smart Data and AI ecosystem.",
-        "government_smart_data_perspective": "The UK Smart Data programme should focus on developing clear governance and risk management frameworks for agentic AI to support its adoption in banking and other sectors.",
-        "smart_data_ai_link": "The intersection of Smart Data and AI is crucial for the development and adoption of agentic AI in banking, where governance and risk management are key challenges.",
+        "primary_category": "Smart Data + AI",
+        "bottom_line": "Open Banking is leveraging its existing infrastructure to support the development of AI-enabled services, with interim guidance to ensure safety and customer protection.",
+        "summary": "Open Banking is using its secure infrastructure to support AI agents, providing guidance to help firms explore and develop AI-enabled services while maintaining safeguards.",
+        "why_it_matters": "Open Banking's existing infrastructure and guidance are key to safely developing AI-enabled services, aligning with the UK's Smart Data and AI policy priorities.",
+        "government_smart_data_perspective": "The UK Smart Data programme should consider how Open Banking's existing capabilities can be leveraged to support the development of AI-enabled services, while ensuring appropriate safeguards and customer protection.",
+        "smart_data_ai_link": "Open Banking's existing infrastructure and guidance provide a foundation for AI-enabled services, aligning with the UK's Smart Data and AI policy goals.",
         "pestle": {
           "political": [],
           "economic": [],
           "social": [],
-          "technological": [],
+          "technological": [
+            "APIs",
+            "trust_identity",
+            "interoperability",
+            "AI"
+          ],
+          "legal": [
+            "data_protection"
+          ],
+          "environmental": []
+        },
+        "swot": {
+          "strengths": [
+            "Existing Open Banking infrastructure supports the development of AI-enabled services"
+          ],
+          "weaknesses": [
+            "No new regulatory requirements or changes to existing ones"
+          ],
+          "opportunities": [
+            "Supporting the development of AI-enabled services within Open Banking"
+          ],
+          "threats": [
+            "Ensuring the safety and customer protection of AI agents within Open Banking"
+          ]
+        },
+        "priority": {
+          "urgency": 3,
+          "impact": 4,
+          "consequences": 3,
+          "policy_advancement": 2,
+          "opportunity": 4,
+          "monitoring_need": 5,
+          "strategic_significance": 4,
+          "implementation_risk": 3,
+          "novelty": 2,
+          "evidence_strength": 5,
+          "rationale": "The development of AI agents in Open Banking is a significant intersection of Smart Data and AI, with existing infrastructure providing a strong foundation for innovation while maintaining customer protection."
+        },
+        "policy_or_market_implications": [
+          "Open Banking's existing infrastructure can be leveraged to support the development of AI-enabled services",
+          "The interim guidance provides a practical starting point for firms considering the use of AI agents within Open Banking"
+        ],
+        "key_claims": [
+          {
+            "claim": "Open Banking's existing infrastructure provides a secure, regulated route for accessing financial data and initiating account-to-account payments",
+            "claim_type": "reported_fact",
+            "evidence_note": ""
+          },
+          {
+            "claim": "The guidance sets out practical recommendations covering areas such as agent identification, transparency, security and customer control",
+            "claim_type": "reported_fact",
+            "evidence_note": ""
+          },
+          {
+            "claim": "The guidance is intended to help firms make use of existing Open Banking capabilities and provides a practical starting point for those looking to explore or support AI-enabled services",
+            "claim_type": "analysis",
+            "evidence_note": ""
+          }
+        ],
+        "source_perspective": "Open Banking is committed to supporting the development of AI-enabled services within its ecosystem, with interim guidance to ensure safety and customer protection.",
+        "tensions_or_tradeoffs": [
+          "Balancing innovation with customer protection and existing regulatory requirements",
+          "Ensuring the safety and customer protection of AI agents within Open Banking"
+        ],
+        "follow_up_questions": [
+          "What are the specific areas of customer control that the guidance aims to address?",
+          "How will OBL work with the wider Open Banking ecosystem and regulators to understand the policy, regulatory and technical challenges related to AI agents?"
+        ],
+        "hashtags": [
+          "#AIxSmartData",
+          "#Opportunity",
+          "#Monitor",
+          "#Strategic",
+          "#Threat"
+        ],
+        "tags": [
+          "#AIxSmartData",
+          "#OpenBanking",
+          "#Interoperability",
+          "#DigitalIdentity",
+          "#Consent",
+          "#DataProtection",
+          "#TrustFramework",
+          "#OpenFinance"
+        ],
+        "confidence": "high"
+      },
+      "final_score": 79.2,
+      "priority_score": 68.0,
+      "mode": "monthly"
+    },
+    {
+      "article": {
+        "url": "http://www.asiabulletin.com/news/279537419/world-insights-10-defining-questions-for-the-middle-east-in-2027",
+        "canonical_url": "https://www.asiabulletin.com/news/279537419/world-insights-10-defining-questions-for-the-middle-east-in-2027",
+        "title": "World Insights: 10 defining questions for the Middle East in 2027",
+        "source_name": "asiabulletin.com",
+        "author": "",
+        "published_at": "2027-01-01T00:00:00Z",
+        "discovered_at": "2027-01-01T16:01:59.646923Z",
+        "discovery_method": "gdelt:smart data artificial intelligence",
+        "heuristic_score": 51.74,
+        "matched_terms": [
+          "AI",
+          "interoperability",
+          "sectors",
+          "recent"
+        ]
+      },
+      "analysis": {
+        "relevance_score": 51,
+        "relevance_tier": "high",
+        "primary_category": "AI",
+        "bottom_line": "The Middle East's 2027 outlook is marked by unresolved conflicts, economic pressures, and AI-related challenges, highlighting the need for regional and international cooperation.",
+        "summary": "The Middle East faces a series of defining questions in 2027, including the potential for renewed conflict between Iran and the U.S., the future of the Saudi-Houthis conflict, and the impact of U.S. policy changes. AI and security partnerships are also key areas of focus.",
+        "why_it_matters": "These developments underscore the importance of regional and international cooperation in addressing AI and security challenges in the Middle East.",
+        "government_smart_data_perspective": "The UK Smart Data programme should consider how to leverage AI and security partnerships to address emerging threats and promote stability in the region.",
+        "smart_data_ai_link": "The UK Smart Data programme should explore how AI can be used to enhance security partnerships and address regional conflicts.",
+        "pestle": {
+          "political": [],
+          "economic": [],
+          "social": [],
+          "technological": [
+            "AI",
+            "interoperability"
+          ],
           "legal": [],
           "environmental": []
         },
         "swot": {
-          "strengths": [],
-          "weaknesses": [
-            "Lack of clear governance and risk management frameworks for agentic AI in banking."
+          "strengths": [
+            "AI and security partnerships can be leveraged to address regional challenges"
           ],
-          "opportunities": [],
+          "weaknesses": [
+            "Regional conflicts and economic pressures may hinder progress"
+          ],
+          "opportunities": [
+            "AI can be used to enhance security and stability"
+          ],
           "threats": [
-            "External developments that could obstruct or fragment objectives related to agentic AI in banking."
+            "Growing tensions and conflicts may impede progress"
           ]
         },
         "priority": {
           "urgency": 5,
-          "impact": 5,
+          "impact": 4,
           "consequences": 3,
           "policy_advancement": 2,
           "opportunity": 1,
@@ -236,211 +377,63 @@
           "implementation_risk": 3,
           "novelty": 2,
           "evidence_strength": 5,
-          "rationale": "The UK Smart Data programme should focus on developing clear governance and risk management frameworks for agentic AI to support its adoption in banking and other sectors."
+          "rationale": "The evidence highlights the need for regional and international cooperation in addressing AI and security challenges, which is relevant to the UK Smart Data programme's focus on Smart Data and AI."
         },
         "policy_or_market_implications": [
-          "The UK Smart Data programme should prioritize the development of governance and risk management frameworks for agentic AI.",
-          "The UK government should consider the potential impact of external developments on the adoption of agentic AI in banking."
+          "The UK Smart Data programme should explore how AI can be used to enhance security partnerships and address regional conflicts.",
+          "The UK Smart Data programme should consider how to leverage AI and security partnerships to address emerging threats and promote stability in the region."
         ],
         "key_claims": [
           {
-            "claim": "The main issue holding back the adoption of agentic AI in banking is the lack of clear governance and risk management frameworks.",
+            "claim": "The U.S.-Iran conflict remains unresolved, posing a significant threat to regional stability.",
             "claim_type": "analysis",
-            "evidence_note": "The article describes the challenges faced by UK banks in moving agentic AI pilots into production, highlighting the need for clear governance and risk management frameworks."
+            "evidence_note": ""
+          },
+          {
+            "claim": "The Saudi-Houthis conflict is likely to continue, with implications for the wider Middle East.",
+            "claim_type": "analysis",
+            "evidence_note": ""
+          },
+          {
+            "claim": "Growing tensions around the Strait of Hormuz and the Red Sea highlight the need for enhanced security measures.",
+            "claim_type": "analysis",
+            "evidence_note": ""
+          },
+          {
+            "claim": "AI and security partnerships are emerging as key areas of focus for regional stability.",
+            "claim_type": "analysis",
+            "evidence_note": ""
           }
         ],
-        "source_perspective": "Raidiam insights",
+        "source_perspective": "The evidence suggests that the UK Smart Data programme should consider how to leverage AI and security partnerships to address emerging threats and promote stability in the region.",
         "tensions_or_tradeoffs": [
-          "Balancing the need for clear governance and risk management frameworks with the need to quickly develop and deploy agentic AI pilots.",
-          "The potential impact of external developments on the adoption of agentic AI in banking."
+          "Balancing the need for regional stability with the potential for renewed conflict between Iran and the U.S.",
+          "Addressing the challenges posed by the Saudi-Houthis conflict while promoting diplomatic solutions."
         ],
         "follow_up_questions": [
-          "What are the specific governance and risk management frameworks needed for agentic AI in banking?",
-          "How can the UK government support the development of these frameworks?",
-          "What external developments could potentially obstruct or fragment objectives related to agentic AI in banking?"
+          "What role can AI play in enhancing security partnerships and addressing regional conflicts?",
+          "How can the UK Smart Data programme support the development of regional security architectures?"
         ],
         "hashtags": [
-          "#AIxSmartData",
           "#Monitor",
           "#Urgent",
           "#Strategic",
-          "#Threat",
-          "#PolicyGap"
+          "#Threat"
         ],
         "tags": [
           "#AIxSmartData",
-          "#PolicyGap",
-          "#Opportunity",
-          "#Threat",
           "#Monitor",
           "#Urgent",
           "#Strategic",
           "#ImplementationRisk",
-          "#RegulatoryChange",
-          "#DataProtection",
-          "#Interoperability",
-          "#DigitalIdentity",
-          "#Consent",
-          "#Competition",
-          "#EconomicSecurity",
-          "#OpenFinance",
+          "#Threat",
           "#OpenProperty",
-          "#Energy",
-          "#Transport",
-          "#Trade",
-          "#Fraud",
-          "#International",
-          "#TrustFramework",
-          "#DataPortability"
+          "#OpenFinance"
         ],
         "confidence": "high"
       },
-      "final_score": 78.68,
-      "priority_score": 67.2,
-      "mode": "monthly"
-    },
-    {
-      "article": {
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU2Z6Tzlsc2h1dHhpcEFRWTJaTTdxRjg3dGNQTXM5VGljOU85UEVPNURPUkhBclk3LTJkNHpYOU51c1BtWTlZZEwxMk9Yb1EyNWJ2d3o2Ri1yRzNGN3NtOE1ubGpZcU1aQW4xc08tOXNzekZBdGJiTjdpUWlpZi1MTHp5d1E2aWpGYU4zM0psNVcxcmRQMWEySTlCNDlyR3gzZVFXRlRzMzhkRHZ3WmxJSnN0SzR0ZW92MU1sZnB0VFVsQQ?oc=5",
-        "canonical_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU2Z6Tzlsc2h1dHhpcEFRWTJaTTdxRjg3dGNQTXM5VGljOU85UEVPNURPUkhBclk3LTJkNHpYOU51c1BtWTlZZEwxMk9Yb1EyNWJ2d3o2Ri1yRzNGN3NtOE1ubGpZcU1aQW4xc08tOXNzekZBdGJiTjdpUWlpZi1MTHp5d1E2aWpGYU4zM0psNVcxcmRQMWEySTlCNDlyR3gzZVFXRlRzMzhkRHZ3WmxJSnN0SzR0ZW92MU1sZnB0VFVsQQ?oc=5",
-        "title": "From the Travel Rule to AI Agents: Why Payments Need Verifiable Organizational Identity",
-        "source_name": "FinanceX Magazine",
-        "author": "",
-        "published_at": "2026-11-19T13:49:55Z",
-        "discovered_at": "2026-12-02T04:53:58.520520Z",
-        "discovery_method": "google_news:AI delegation identity",
-        "heuristic_score": 43.88,
-        "matched_terms": [
-          "AI",
-          "sectors",
-          "recent"
-        ]
-      },
-      "analysis": {
-        "relevance_score": 43,
-        "relevance_tier": "high",
-        "primary_category": "AI",
-        "bottom_line": "From the Travel Rule to AI Agents: Why Payments Need Verifiable Organizational Identity is a relevant signal for AI-enabled services, consent, identity or trust, open finance and payments. The radar currently has headline/RSS evidence only, so it should be monitored rather than treated as a confirmed UK policy development.",
-        "summary": "FinanceX Magazine reported the development described in the headline. The full source text was not available to the radar, so no further factual claims are inferred.",
-        "why_it_matters": "The subject intersects with AI-enabled services, consent, identity or trust, open finance and payments, which is relevant to the Smart Data programme. Its practical UK significance cannot be assessed reliably from the available metadata alone.",
-        "government_smart_data_perspective": "Monitor and verify the original source. Do not infer a UK policy gap, regulatory weakness, adoption case or implementation requirement from this signal alone.",
-        "smart_data_ai_link": "Potential relevance to AI-enabled services, consent, identity or trust, open finance and payments; the available metadata is not enough to establish a concrete UK Smart Data or AI policy implication.",
-        "pestle": {
-          "political": [],
-          "economic": [],
-          "social": [],
-          "technological": [],
-          "legal": [],
-          "environmental": []
-        },
-        "swot": {
-          "strengths": [],
-          "weaknesses": [],
-          "opportunities": [],
-          "threats": []
-        },
-        "priority": {
-          "urgency": 3,
-          "impact": 3,
-          "consequences": 3,
-          "policy_advancement": 2,
-          "opportunity": 3,
-          "monitoring_need": 5,
-          "strategic_significance": 3,
-          "implementation_risk": 2,
-          "novelty": 2,
-          "evidence_strength": 2,
-          "rationale": "The headline is relevant to AI-enabled services, consent, identity or trust, open finance and payments, but the radar does not have enough source text to support a UK policy conclusion. Treat this as a monitoring signal pending verification of the original article."
-        },
-        "policy_or_market_implications": [
-          "Verify the original source before drawing any UK policy or market implication."
-        ],
-        "key_claims": [],
-        "source_perspective": "Monitoring signal from FinanceX Magazine; the radar has not inferred the source's motives, position or UK applicability from metadata alone.",
-        "tensions_or_tradeoffs": [],
-        "follow_up_questions": [
-          "Does the full source contain evidence with a concrete implication for UK Smart Data policy or implementation?"
-        ],
-        "hashtags": [
-          "#Monitor"
-        ],
-        "tags": [],
-        "confidence": "low"
-      },
-      "final_score": 38.5,
-      "priority_score": 54.33,
-      "mode": "monthly"
-    },
-    {
-      "article": {
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMmFsODBLbEF1R0RZbEpsWVBRdUY4VFhnRDltZ3AxYkVxZm1uNndKWWpVV3ZRSnAtNzlIU282YWoyU09KQ3BSQW8wSjBzR3BzdGI5R1dLRU1DUWh3Q21LSEtvWW5lZVc3ajdtUUVnQzBnMkNiYWRNZ0pSTV9VbXRxMWFjc2l2V1NZMkFNYmFoVm5ZUHk2UHFjZWVUZUhUcVU?oc=5",
-        "canonical_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMmFsODBLbEF1R0RZbEpsWVBRdUY4VFhnRDltZ3AxYkVxZm1uNndKWWpVV3ZRSnAtNzlIU282YWoyU09KQ3BSQW8wSjBzR3BzdGI5R1dLRU1DUWh3Q21LSEtvWW5lZVc3ajdtUUVnQzBnMkNiYWRNZ0pSTV9VbXRxMWFjc2l2V1NZMkFNYmFoVm5ZUHk2UHFjZWVUZUhUcVU?oc=5",
-        "title": "Communications Biology Study Launches SMART Database for Stress Metabolite Analysis and Research",
-        "source_name": "CASRAI",
-        "author": "",
-        "published_at": "2026-11-29T21:43:18Z",
-        "discovered_at": "2026-12-02T04:53:58.542174Z",
-        "discovery_method": "google_news:smart data standards governance",
-        "heuristic_score": 51.11,
-        "matched_terms": [
-          "smart data",
-          "sectors",
-          "recent"
-        ]
-      },
-      "analysis": {
-        "relevance_score": 51,
-        "relevance_tier": "high",
-        "primary_category": "Non-Negotiable",
-        "bottom_line": "Communications Biology Study Launches SMART Database for Stress Metabolite Analysis and Research is a relevant signal for Smart Data. The radar currently has headline/RSS evidence only, so it should be monitored rather than treated as a confirmed UK policy development.",
-        "summary": "CASRAI reported the development described in the headline. The full source text was not available to the radar, so no further factual claims are inferred.",
-        "why_it_matters": "The subject intersects with Smart Data, which is relevant to the Smart Data programme. Its practical UK significance cannot be assessed reliably from the available metadata alone.",
-        "government_smart_data_perspective": "Monitor and verify the original source. Do not infer a UK policy gap, regulatory weakness, adoption case or implementation requirement from this signal alone.",
-        "smart_data_ai_link": "Potential relevance to Smart Data; the available metadata is not enough to establish a concrete UK Smart Data or AI policy implication.",
-        "pestle": {
-          "political": [],
-          "economic": [],
-          "social": [],
-          "technological": [],
-          "legal": [],
-          "environmental": []
-        },
-        "swot": {
-          "strengths": [],
-          "weaknesses": [],
-          "opportunities": [],
-          "threats": []
-        },
-        "priority": {
-          "urgency": 3,
-          "impact": 2,
-          "consequences": 1,
-          "policy_advancement": 2,
-          "opportunity": 1,
-          "monitoring_need": 5,
-          "strategic_significance": 3,
-          "implementation_risk": 2,
-          "novelty": 2,
-          "evidence_strength": 2,
-          "rationale": "The headline is relevant to Smart Data, but the radar does not have enough source text to support a UK policy conclusion. Treat this as a monitoring signal pending verification of the original article."
-        },
-        "policy_or_market_implications": [
-          "Verify the original source before drawing any UK policy or market implication."
-        ],
-        "key_claims": [],
-        "source_perspective": "Monitoring signal from CASRAI; the radar has not inferred the source's motives, position or UK applicability from metadata alone.",
-        "tensions_or_tradeoffs": [],
-        "follow_up_questions": [
-          "Does the full source contain evidence with a concrete implication for UK Smart Data policy or implementation?"
-        ],
-        "hashtags": [
-          "#Monitor"
-        ],
-        "tags": [],
-        "confidence": "low"
-      },
-      "final_score": 33.0,
-      "priority_score": 41.74,
+      "final_score": 59.43,
+      "priority_score": 63.8,
       "mode": "monthly"
     }
   ]
